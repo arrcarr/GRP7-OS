@@ -33,16 +33,16 @@ public class MainMenu extends javax.swing.JFrame {
         jPanel2 = new javax.swing.JPanel();
         jPanel3 = new javax.swing.JPanel();
         jLabel1 = new javax.swing.JLabel();
-        jButton2 = new javax.swing.JButton();
-        jButton1 = new javax.swing.JButton();
+        openMLQ = new javax.swing.JButton();
+        openPNP = new javax.swing.JButton();
         jPanel5 = new javax.swing.JPanel();
         jPanel6 = new javax.swing.JPanel();
         jLabel3 = new javax.swing.JLabel();
-        jButton3 = new javax.swing.JButton();
-        jButton4 = new javax.swing.JButton();
+        openLook = new javax.swing.JButton();
+        openSSTF = new javax.swing.JButton();
         jPanel4 = new javax.swing.JPanel();
-        jButton5 = new javax.swing.JButton();
-        jButton6 = new javax.swing.JButton();
+        openAbout = new javax.swing.JButton();
+        openExit = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
 
@@ -84,13 +84,13 @@ public class MainMenu extends javax.swing.JFrame {
             .addComponent(jLabel1, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 71, Short.MAX_VALUE)
         );
 
-        jButton2.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
-        jButton2.setText("Multilevel Queue");
-        jButton2.addActionListener(this::jButton2ActionPerformed);
+        openMLQ.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
+        openMLQ.setText("Multilevel Queue");
+        openMLQ.addActionListener(this::openMLQActionPerformed);
 
-        jButton1.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
-        jButton1.setText("Priority (Non Preemptive)");
-        jButton1.addActionListener(this::jButton1ActionPerformed);
+        openPNP.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
+        openPNP.setText("Priority (Non Preemptive)");
+        openPNP.addActionListener(this::openPNPActionPerformed);
 
         javax.swing.GroupLayout jPanel2Layout = new javax.swing.GroupLayout(jPanel2);
         jPanel2.setLayout(jPanel2Layout);
@@ -98,9 +98,9 @@ public class MainMenu extends javax.swing.JFrame {
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addComponent(jPanel3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
             .addGroup(jPanel2Layout.createSequentialGroup()
-                .addComponent(jButton2, javax.swing.GroupLayout.PREFERRED_SIZE, 430, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(openMLQ, javax.swing.GroupLayout.PREFERRED_SIZE, 430, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(63, 63, 63)
-                .addComponent(jButton1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addComponent(openPNP, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         jPanel2Layout.setVerticalGroup(
             jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -108,8 +108,8 @@ public class MainMenu extends javax.swing.JFrame {
                 .addComponent(jPanel3, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(jPanel2Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jButton1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(jButton2, javax.swing.GroupLayout.DEFAULT_SIZE, 114, Short.MAX_VALUE)))
+                    .addComponent(openPNP, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(openMLQ, javax.swing.GroupLayout.DEFAULT_SIZE, 114, Short.MAX_VALUE)))
         );
 
         jPanel6.setBackground(new java.awt.Color(204, 255, 204));
@@ -129,13 +129,13 @@ public class MainMenu extends javax.swing.JFrame {
             .addComponent(jLabel3, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 71, Short.MAX_VALUE)
         );
 
-        jButton3.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
-        jButton3.setText("Look");
-        jButton3.addActionListener(this::jButton3ActionPerformed);
+        openLook.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
+        openLook.setText("Look");
+        openLook.addActionListener(this::openLookActionPerformed);
 
-        jButton4.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
-        jButton4.setText("SSTF");
-        jButton4.addActionListener(this::jButton4ActionPerformed);
+        openSSTF.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
+        openSSTF.setText("SSTF");
+        openSSTF.addActionListener(this::openSSTFActionPerformed);
 
         javax.swing.GroupLayout jPanel5Layout = new javax.swing.GroupLayout(jPanel5);
         jPanel5.setLayout(jPanel5Layout);
@@ -143,9 +143,9 @@ public class MainMenu extends javax.swing.JFrame {
             jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addComponent(jPanel6, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
             .addGroup(jPanel5Layout.createSequentialGroup()
-                .addComponent(jButton3, javax.swing.GroupLayout.PREFERRED_SIZE, 430, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addComponent(openLook, javax.swing.GroupLayout.PREFERRED_SIZE, 430, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(63, 63, 63)
-                .addComponent(jButton4, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addComponent(openSSTF, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         jPanel5Layout.setVerticalGroup(
             jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -153,17 +153,17 @@ public class MainMenu extends javax.swing.JFrame {
                 .addComponent(jPanel6, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(jPanel5Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jButton4, javax.swing.GroupLayout.DEFAULT_SIZE, 114, Short.MAX_VALUE)
-                    .addComponent(jButton3, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
+                    .addComponent(openSSTF, javax.swing.GroupLayout.DEFAULT_SIZE, 114, Short.MAX_VALUE)
+                    .addComponent(openLook, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)))
         );
 
         jPanel4.setBackground(new java.awt.Color(204, 255, 255));
 
-        jButton5.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
-        jButton5.setText("About");
+        openAbout.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
+        openAbout.setText("About");
 
-        jButton6.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
-        jButton6.setText("Exit");
+        openExit.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
+        openExit.setText("Exit");
 
         javax.swing.GroupLayout jPanel4Layout = new javax.swing.GroupLayout(jPanel4);
         jPanel4.setLayout(jPanel4Layout);
@@ -171,9 +171,9 @@ public class MainMenu extends javax.swing.JFrame {
             jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(jPanel4Layout.createSequentialGroup()
                 .addGap(290, 290, 290)
-                .addComponent(jButton5)
+                .addComponent(openAbout)
                 .addGap(87, 87, 87)
-                .addComponent(jButton6)
+                .addComponent(openExit)
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
         jPanel4Layout.setVerticalGroup(
@@ -181,8 +181,8 @@ public class MainMenu extends javax.swing.JFrame {
             .addGroup(jPanel4Layout.createSequentialGroup()
                 .addGap(26, 26, 26)
                 .addGroup(jPanel4Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton5)
-                    .addComponent(jButton6))
+                    .addComponent(openAbout)
+                    .addComponent(openExit))
                 .addContainerGap(22, Short.MAX_VALUE))
         );
 
@@ -225,20 +225,27 @@ public class MainMenu extends javax.swing.JFrame {
         schedulerWindow.setVisible(true);
     }//GEN-LAST:event_jButton1ActionPerformed
 
-    private void jButton2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton2ActionPerformed
+    private void openMLQActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openMLQActionPerformed
         MLQ_GUI schedulerWindow = new MLQ_GUI(() -> setVisible(true));
         schedulerWindow.setLocationRelativeTo(this);
         setVisible(false);
         schedulerWindow.setVisible(true);
-    }//GEN-LAST:event_jButton2ActionPerformed
+    }//GEN-LAST:event_openMLQActionPerformed
 
-    private void jButton3ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton3ActionPerformed
+    private void openLookActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openLookActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jButton3ActionPerformed
+    }//GEN-LAST:event_openLookActionPerformed
 
-    private void jButton4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButton4ActionPerformed
+    private void openSSTFActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openSSTFActionPerformed
             new SSTF_GUI().setVisible(true);
-    }//GEN-LAST:event_jButton4ActionPerformed
+    }//GEN-LAST:event_openSSTFActionPerformed
+
+    private void openPNPActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openPNPActionPerformed
+        // TODO add your handling code here:
+        
+        PNP_GUI pnpWindow = new PNP_GUI();
+        pnpWindow.setVisible(true);
+    }//GEN-LAST:event_openPNPActionPerformed
 
     /**
      * @param args the command line arguments
@@ -266,12 +273,6 @@ public class MainMenu extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButton1;
-    private javax.swing.JButton jButton2;
-    private javax.swing.JButton jButton3;
-    private javax.swing.JButton jButton4;
-    private javax.swing.JButton jButton5;
-    private javax.swing.JButton jButton6;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel2;
     private javax.swing.JLabel jLabel3;
@@ -281,5 +282,11 @@ public class MainMenu extends javax.swing.JFrame {
     private javax.swing.JPanel jPanel4;
     private javax.swing.JPanel jPanel5;
     private javax.swing.JPanel jPanel6;
+    private javax.swing.JButton openAbout;
+    private javax.swing.JButton openExit;
+    private javax.swing.JButton openLook;
+    private javax.swing.JButton openMLQ;
+    private javax.swing.JButton openPNP;
+    private javax.swing.JButton openSSTF;
     // End of variables declaration//GEN-END:variables
 }
