@@ -19,6 +19,11 @@ import javax.swing.table.DefaultTableModel;
 /**
  * GUI for SSTF Disk Scheduling.
  */
+
+/**
+ * Algorithm: Shortest Seek Time First (SSTF) - Disk Scheduling
+ * Made By Tzar Lance Jester C. Fuentes
+ */
 public class SSTF_GUI extends javax.swing.JFrame {
 
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(SSTF_GUI.class.getName());

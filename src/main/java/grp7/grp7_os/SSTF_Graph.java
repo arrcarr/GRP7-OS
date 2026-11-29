@@ -1,5 +1,9 @@
 package grp7.grp7_os;
 
+/**
+ * Algorithm: Shortest Seek Time First (SSTF) - Disk Scheduling
+ * Made By Tzar Lance Jester C. Fuentes
+ */
 import java.awt.BasicStroke;
 import java.awt.Color;
 import java.awt.Graphics;

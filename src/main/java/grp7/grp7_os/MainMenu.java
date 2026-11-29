@@ -3,10 +3,11 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JFrame.java to edit this template
  */
 package grp7.grp7_os;
-
+import javax.swing.*;
+import java.awt.*;
 /**
  *
- * @author cecile
+ *  * Author: Rafael Francis P. Carrillo
  */
 public class MainMenu extends javax.swing.JFrame {
     
@@ -161,9 +162,11 @@ public class MainMenu extends javax.swing.JFrame {
 
         openAbout.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
         openAbout.setText("About");
+        openAbout.addActionListener(this::openAboutActionPerformed);
 
         openExit.setFont(new java.awt.Font("sansserif", 0, 36)); // NOI18N
         openExit.setText("Exit");
+        openExit.addActionListener(this::openExitActionPerformed);
 
         javax.swing.GroupLayout jPanel4Layout = new javax.swing.GroupLayout(jPanel4);
         jPanel4.setLayout(jPanel4Layout);
@@ -234,6 +237,7 @@ public class MainMenu extends javax.swing.JFrame {
 
     private void openLookActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openLookActionPerformed
         // TODO add your handling code here:
+         new LOOK_GUI().setVisible(true);
     }//GEN-LAST:event_openLookActionPerformed
 
     private void openSSTFActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openSSTFActionPerformed
@@ -246,6 +250,28 @@ public class MainMenu extends javax.swing.JFrame {
         PNP_GUI pnpWindow = new PNP_GUI();
         pnpWindow.setVisible(true);
     }//GEN-LAST:event_openPNPActionPerformed
+
+    private void openAboutActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openAboutActionPerformed
+        // TODO add your handling code here:
+        Font font = new Font("SansSerif", Font.PLAIN, 36);
+        UIManager.put("OptionPane.messageFont", font);
+        UIManager.put("OptionPane.buttonFont", font);
+        
+        JOptionPane.showMessageDialog(this,
+                    "Group Number: Group 7\n\n" +
+                    "Group Members:\n" +
+                    "• Rafael Francis P. Carrillo\n" +
+                    "• Prince Irwin Martin Diaz\n" +
+                    "• Tzar Lance Jester Fuentes\n" +
+                    "• Arwhil Antonio Estorninos",
+                    "About Developers",
+                    JOptionPane.INFORMATION_MESSAGE);
+    }//GEN-LAST:event_openAboutActionPerformed
+
+    private void openExitActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_openExitActionPerformed
+        // TODO add your handling code here:
+        System.exit(0);
+    }//GEN-LAST:event_openExitActionPerformed
 
     /**
      * @param args the command line arguments

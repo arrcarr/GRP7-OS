@@ -286,6 +286,9 @@
             </Property>
             <Property name="text" type="java.lang.String" value="About"/>
           </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="openAboutActionPerformed"/>
+          </Events>
         </Component>
         <Component class="javax.swing.JButton" name="openExit">
           <Properties>
@@ -294,6 +297,9 @@
             </Property>
             <Property name="text" type="java.lang.String" value="Exit"/>
           </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="openExitActionPerformed"/>
+          </Events>
         </Component>
       </SubComponents>
     </Container>

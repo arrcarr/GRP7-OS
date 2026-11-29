@@ -1,5 +1,10 @@
 package grp7.grp7_os;
 
+/**
+ * Author: Prince Irwin Martin Diaz
+ * Algorithm: Multi level queue
+ * Conventions: queue 1 (RR), queue 2 (RR), queue 3 (FCFS)
+ */
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Dimension;
